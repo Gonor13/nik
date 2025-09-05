@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мой сайт</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #121212;
+    color: #fff;
+  }
+  a { text-decoration: none; color: inherit; }
+  section { padding: 100px 20px; text-align: center; }
+  h1,h2,h3 { margin: 20px 0; }
+  p { font-size: 1.1em; line-height: 1.6; }
+  
+  /* Кнопки */
+  .btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 1px solid #fff;
+    color: #fff;
+    transition: 0.3s;
+    margin-top: 20px;
+  }
+  .btn:hover { background: #fff; color: #121212; }
+
+  /* Проекты */
+  .projects { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 40px; }
+  .project-card {
+    background: #1e1e1e;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .project-card img { width: 100%; border-radius: 8px; }
+  .project-card:hover { transform: scale(1.05); box-shadow: 0 10px 20px rgba(255,255,255,0.2); }
+
+  /* Форма контактов */
+  form { display: flex; flex-direction: column; align-items: center; gap: 15px; margin-top: 30px; }
+  input, textarea {
+    padding: 10px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+    background: #1e1e1e;
+    color: #fff;
+  }
+  input::placeholder, textarea::placeholder { color: #aaa; }
+  button { padding: 12px 25px; border: none; border-radius: 5px; background: #fff; color: #121212; cursor: pointer; transition: 0.3s; }
+  button:hover { background: #ccc; }
+
+  /* Анимация fade-in */
+  .fade-in { opacity: 0; transform: translateY(20px); animation: fadeInAnim 1s forwards; }
+  @keyframes fadeInAnim { to { opacity: 1; transform: translateY(0); } }
+</style>
+</head>
+<body>
+
+<!-- Главная -->
+<section class="landing fade-in">
+  <h1>Привет, я [Твоё имя]</h1>
+  <p>Web3 Community Manager / [твоя профессия]</p>
+  <a href="#projects" class="btn">Мои проекты</a>
+</section>
+
+<!-- Обо мне -->
+<section id="about" class="fade-in">
+  <h2>Обо мне</h2>
+  <p>Я занимаюсь [твоя сфера] с [год]. Моя специализация — [что умеешь]. Люблю создавать проекты, которые [цель твоей работы].</p>
+</section>
+
+<!-- Проекты -->
+<section id="projects" class="fade-in">
+  <h2>Проекты</h2>
+  <div class="projects">
+    <div class="project-card">
+      <img src="[ссылка на картинку]" alt="Проект 1">
+      <h3>Проект 1</h3>
+      <p>Краткое описание проекта.</p>
+    </div>
+    <div class="project-card">
+      <img src="[ссылка на картинку]" alt="Проект 2">
+      <h3>Проект 2</h3>
+      <p>Краткое описание проекта.</p>
+    </div>
+    <!-- Добавляй больше карточек проектов по необходимости -->
+  </div>
+</section>
+
+<!-- Контакты -->
+<section id="contacts" class="fade-in">
+  <h2>Контакты</h2>
+  <p>Свяжитесь со мной через email или соцсети</p>
+  <form>
+    <input type="text" placeholder="Имя" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Сообщение" rows="5" required></textarea>
+    <button type="submit">Отправить</button>
+  </form>
+</section>
+
+<!-- Футер -->
+<footer class="fade-in" style="padding: 50px; text-align:center; border-top: 1px solid #333;">
+  <p>© [Твоё имя] | <a href="#">Telegram</a> | <a href="#">LinkedIn</a> | <a href="#">Twitter</a></p>
+</footer>
+
+</body>
+</html>
